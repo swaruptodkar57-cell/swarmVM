@@ -1,0 +1,62 @@
+[
+  {
+    "id": "conditional_branch_chain",
+    "difficulty": "hard",
+    "task": "If memory['x'] > memory['y'], return memory['x'] minus memory['y']. Else return memory['y'] minus memory['x']. Return the absolute difference.",
+    "memory": {"x": 30, "y": 45},
+    "expected_result": 15,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 14,
+    "tools": []
+  },
+  {
+    "id": "multi_step_calculation",
+    "difficulty": "hard",
+    "task": "Compute (memory['a'] + memory['b']) * memory['c'] and return it.",
+    "memory": {"a": 3, "b": 4, "c": 5},
+    "expected_result": 35,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 7,
+    "tools": []
+  },
+  {
+    "id": "recursive_store_chain",
+    "difficulty": "hard",
+    "task": "Store memory['base'] + 1 at 'v1'. Store 'v1' + 1 at 'v2'. Store 'v2' + 1 at 'v3'. Return memory['v3'].",
+    "memory": {"base": 10},
+    "expected_result": 13,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 12,
+    "tools": []
+  },
+  {
+    "id": "tool_call_and_store",
+    "difficulty": "hard",
+    "task": "Call the 'lookup' tool with memory['key'] as input. Store the result at memory['output']. Return memory['output'].",
+    "memory": {"key": "test_key"},
+    "expected_result": null,
+    "expected_result_type": "str",
+    "optimal_instruction_count": 5,
+    "tools": ["lookup"]
+  },
+  {
+    "id": "yield_to_agent",
+    "difficulty": "hard",
+    "task": "Push the value 42 and yield control to 'sub_agent'.",
+    "memory": {},
+    "expected_result": null,
+    "expected_result_type": "any",
+    "optimal_instruction_count": 3,
+    "tools": []
+  },
+  {
+    "id": "complex_branching",
+    "difficulty": "hard",
+    "task": "If memory['score'] >= 90 push 'A'. If >= 80 push 'B'. Else push 'C'. Return the grade.",
+    "memory": {"score": 85},
+    "expected_result": "B",
+    "expected_result_type": "str",
+    "optimal_instruction_count": 16,
+    "tools": []
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "add_two_numbers",
+    "difficulty": "easy",
+    "task": "Add the values at memory[0] and memory[1]. Return the sum.",
+    "memory": {"0": 14, "1": 27},
+    "expected_result": 41,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 4,
+    "tools": []
+  },
+  {
+    "id": "multiply_two_numbers",
+    "difficulty": "easy",
+    "task": "Multiply memory[0] by memory[1]. Return the product.",
+    "memory": {"0": 6, "1": 7},
+    "expected_result": 42,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 4,
+    "tools": []
+  },
+  {
+    "id": "subtract_numbers",
+    "difficulty": "easy",
+    "task": "Subtract memory[1] from memory[0]. Return the result.",
+    "memory": {"0": 100, "1": 37},
+    "expected_result": 63,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 4,
+    "tools": []
+  },
+  {
+    "id": "push_literal",
+    "difficulty": "easy",
+    "task": "Push the integer 255 onto the stack and return it.",
+    "memory": {},
+    "expected_result": 255,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 2,
+    "tools": []
+  },
+  {
+    "id": "memory_roundtrip",
+    "difficulty": "easy",
+    "task": "Store the value 99 at memory address 'temp', then retrieve it and return it.",
+    "memory": {},
+    "expected_result": 99,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 4,
+    "tools": []
+  },
+  {
+    "id": "double_value",
+    "difficulty": "easy",
+    "task": "Double the value stored at memory['x'] and return the result.",
+    "memory": {"x": 21},
+    "expected_result": 42,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 5,
+    "tools": []
+  },
+  {
+    "id": "compare_equal",
+    "difficulty": "easy",
+    "task": "Push 1 if memory[0] equals memory[1], else push 0. Return the result.",
+    "memory": {"0": 7, "1": 7},
+    "expected_result": 1,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 4,
+    "tools": []
+  },
+  {
+    "id": "compare_not_equal",
+    "difficulty": "easy",
+    "task": "Push 1 if memory[0] equals memory[1], else push 0.",
+    "memory": {"0": 3, "1": 9},
+    "expected_result": 0,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 4,
+    "tools": []
+  }
+]

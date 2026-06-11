@@ -1,0 +1,82 @@
+[
+  {
+    "id": "fizzbuzz_check_15",
+    "difficulty": "medium",
+    "task": "Push 1 if memory[0] is divisible by both 3 and 5, else push 0.",
+    "memory": {"0": 15},
+    "expected_result": 1,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 12,
+    "tools": []
+  },
+  {
+    "id": "fizzbuzz_check_7",
+    "difficulty": "medium",
+    "task": "Push 1 if memory[0] is divisible by both 3 and 5, else push 0.",
+    "memory": {"0": 7},
+    "expected_result": 0,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 12,
+    "tools": []
+  },
+  {
+    "id": "absolute_value",
+    "difficulty": "medium",
+    "task": "Push the absolute value of memory['n']. If n >= 0 return n, else return -1 * n.",
+    "memory": {"n": -15},
+    "expected_result": 15,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 8,
+    "tools": []
+  },
+  {
+    "id": "max_of_two",
+    "difficulty": "medium",
+    "task": "Return the larger of memory[0] and memory[1].",
+    "memory": {"0": 42, "1": 17},
+    "expected_result": 42,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 9,
+    "tools": []
+  },
+  {
+    "id": "count_mod_check",
+    "difficulty": "medium",
+    "task": "Check if memory['count'] is even (divisible by 2). Push 1 if yes, else 0.",
+    "memory": {"count": 8},
+    "expected_result": 1,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 6,
+    "tools": []
+  },
+  {
+    "id": "chain_add_three",
+    "difficulty": "medium",
+    "task": "Add memory[0], memory[1], and memory[2] together. Return the sum.",
+    "memory": {"0": 10, "1": 20, "2": 30},
+    "expected_result": 60,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 6,
+    "tools": []
+  },
+  {
+    "id": "store_computed_result",
+    "difficulty": "medium",
+    "task": "Multiply memory['a'] by memory['b'], store the result at memory['result'], then return memory['result'].",
+    "memory": {"a": 8, "b": 9},
+    "expected_result": 72,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 7,
+    "tools": []
+  },
+  {
+    "id": "negate_boolean",
+    "difficulty": "medium",
+    "task": "If memory['flag'] is 0 push 1, else push 0. Return the result.",
+    "memory": {"flag": 0},
+    "expected_result": 1,
+    "expected_result_type": "int",
+    "optimal_instruction_count": 3,
+    "tools": []
+  }
+]
